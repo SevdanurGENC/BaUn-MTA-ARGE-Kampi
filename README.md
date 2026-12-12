@@ -6,7 +6,7 @@
 
 *Balıkesir Üniversitesi · TÜBİTAK Milli Teknoloji Atölyeleri*
 
-![Seviye](https://img.shields.io/badge/Seviye-Önlisans%20%26%20Lisans-blue)
+![Seviye](https://img.shields.io/badge/Seviye-Önlisans%20%26%20Lisans%20%26%20YüksekLisans-blue)
 ![Oturum](https://img.shields.io/badge/Oturum-6%20→%209-orange)
 ![Format](https://img.shields.io/badge/Format-PPTX%20%7C%20PDF%20%7C%20DOCX-success)
 ![Lisans](https://img.shields.io/badge/Lisans-MIT-lightgrey)
@@ -42,7 +42,7 @@ BaUn-MTA-ARGE-Kampi/
 
 ---
 
-## 🎤 Sunum Dosyaları
+##  Sunum Dosyaları
 
 | Oturum | Konu | Öne çıkanlar |
 |:---:|---|---|
